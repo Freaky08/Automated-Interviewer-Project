@@ -1,0 +1,14 @@
+streamlit
+openai
+torch
+transformers
+pytesseract
+Pillow
+sounddevice
+scipy
+python-dotenv
+librosa
+pyautogui
+streamlit-webrtc
+av
+opencv-python
